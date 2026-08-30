@@ -307,7 +307,7 @@ export default function Explorer({
             Milestones
           </span>
         </div>
-        <p>A living index of the ideas that moved humanity forward.</p>
+        <p>A site documenting ideas that moved humanity forward. Built with the help of digitizing technology developed by Corey Systems</p>
         <a href="#top">Back to top ↑</a>
       </footer>
       {selected && (
