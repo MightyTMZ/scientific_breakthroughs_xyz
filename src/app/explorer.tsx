@@ -114,7 +114,7 @@ export default function Explorer({
       <header className={styles.header}>
         <a className={styles.brand} href="#top">
           <span>
-            Scientific Breakthroughs
+            Scientific
             <br />
             Breakthroughs &
             <br />
