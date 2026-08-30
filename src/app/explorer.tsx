@@ -114,9 +114,11 @@ export default function Explorer({
       <header className={styles.header}>
         <a className={styles.brand} href="#top">
           <span>
-            Scientific
+            Scientific Breakthroughs
             <br />
-            Breakthroughs
+            Breakthroughs &
+            <br />
+            Milestones
           </span>
         </a>
         <nav>
@@ -300,7 +302,9 @@ export default function Explorer({
           <span>
             Scientific
             <br />
-            Breakthroughs
+            Breakthroughs &
+            <br />
+            Milestones
           </span>
         </div>
         <p>A living index of the ideas that moved humanity forward.</p>
