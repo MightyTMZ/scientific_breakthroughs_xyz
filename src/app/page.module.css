@@ -381,6 +381,7 @@
     11px "DM Mono",
     monospace;
   text-transform: uppercase;
+  color: white;
 }
 .load span {
   font-size: 17px;
