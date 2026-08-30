@@ -5,6 +5,7 @@ import type { Breakthrough } from "./page";
 import styles from "./page.module.css";
 
 const PAGE_SIZE = 18;
+
 const accents = [
   "#ff5c35",
   "#ffd34e",
@@ -13,11 +14,14 @@ const accents = [
   "#c4b5fd",
   "#fb7185",
 ];
+
 const displayCategory = (value: string) =>
   (value?.trim() || "Uncategorized")
     .toLowerCase()
     .replace(/\b\w/g, (l) => l.toUpperCase());
+
 const categoryKey = (value: string) => displayCategory(value).toLowerCase();
+
 const getDates = (text: string) =>
   Array.from(
     new Set(
@@ -26,6 +30,7 @@ const getDates = (text: string) =>
       ) || [],
     ),
   ).slice(0, 5);
+
 const emphasizeDates = (text: string) =>
   text
     .split(/(\b(?:[12]\d{3}|\d{1,2},?\d{3})\s*(?:B\.?C\.?|A\.?D\.?)?\b)/gi)
