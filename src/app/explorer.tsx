@@ -196,7 +196,7 @@ export default function Explorer({
           >
             All <small>{breakthroughs.length}</small>
           </button>
-          {categories.slice(0, 9).map(([key, item]) => (
+          {categories.map(([key, item]) => (
             <button
               key={key}
               className={category === key ? styles.active : ""}
