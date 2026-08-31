@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Breakthrough } from "./page";
 import styles from "./page.module.css";
+import Link from "next/link";
 
 const PAGE_SIZE = 18;
 
@@ -307,7 +308,7 @@ export default function Explorer({
             Milestones
           </span>
         </div>
-        <p>A site documenting ideas that moved humanity forward. Built with the help of digitizing technology developed by Corey Systems</p>
+        <p>A site documenting ideas that moved humanity forward. Built with the help of technology developed by <Link href="https://www.coreysystems.io" target="_blank" style={{ textDecoration: "underline", fontWeight: "bold" }}>Corey Systems</Link></p>
         <a href="#top">Back to top ↑</a>
       </footer>
       {selected && (
